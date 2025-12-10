@@ -1,0 +1,217 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+background: linear-gradient(to right, #e2e2e2,#c9d6ff);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+padding: 20px;
+}
+
+.container{
+    background-color: #fff;
+    border-radius: 30px;
+    box-shadow: 0.5px 10px rgba(0, 0, 0, 0.35);
+    position: relative;
+    overflow: hidden;
+    width:768px;
+    max-width: 100%;
+    min-height: 480px;
+}
+
+.container p{
+    font-size: 14px;
+    line-height: 20px;
+    margin: 20px 0;
+    letter-spacing: 1px;
+}
+.container span{
+    font-size: 15px ;
+
+}
+
+.container a{
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    margin:15px 0 ;
+}
+
+.container button{
+    padding:10px 45px;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 12px;
+    font-weight: 600;
+    background-color: #512da8;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.container input:hover{
+    outline:2px solid  #512da8;
+}
+
+.container input{
+    background-color: #eee;
+    border: none;
+    margin: 8px 0;
+    padding: 10px 15px;
+    width: 100%;
+    outline: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+
+form{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:0 40px;
+    height: 100%;
+    position: absolute;
+    width: 50%;
+    transition: 0.5s;
+    background-color: transparent;
+}
+
+
+
+form h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+form  .link a{
+    display: inline-block;
+    font-size: 15px;
+    padding: 8px 10px;
+    margin: 20px 10px;
+    background-color: #f5f5f5;
+    border-radius: 20%;
+    border: 1px solid black;
+}
+
+#sign-up-right{
+    position: absolute;
+    text-align: center;
+    text-transform: capitalize;
+    width: 50%;
+    height: 100%;
+    right: 0;
+    z-index: 2;
+    padding: 20px;
+    color: white;
+    border-radius:0 130px 130px 0 ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(to right, #512da8,#3602af);
+    border-radius:130px 0 0 130px ;
+    
+}
+
+
+
+#sign-up-right button{
+    border: 1px solid white;
+    background-color: transparent;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+
+
+
+
+
+#sign-in-left button{
+    border: 1px solid white;
+    background-color: transparent;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+
+
+.container .in{
+
+transform: translateX(100px);
+opacity: 0;
+
+}
+
+
+
+.upbutton{
+transform: translateX(-100%);
+transition-duration: 1s;
+
+}
+.inbutton{
+transform: translateX(0);
+transition-duration: 1s;
+
+}
+#up{
+    opacity: 0;
+}
+
+.container .up{
+transition: 1s;
+transform: translateX(100%); 
+animation-name: up;
+animation-duration: 0.8s;
+animation-timing-function: ease;
+animation-fill-mode: forwards;
+}
+@keyframes up {
+
+    30%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 100%;
+    }
+    
+}
+.container .upto{
+transition: 1.2s;
+transform: translateX(0%); 
+animation-name: upto;
+animation-duration: 1s;
+animation-timing-function: ease;
+animation-fill-mode: forwards;
+}
+@keyframes upto {
+
+    0%{
+        opacity: 100%;
+    }
+    50%{
+        opacity: 0%;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
